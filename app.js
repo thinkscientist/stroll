@@ -372,9 +372,9 @@
     $("#sheet").className = "sheet";
     $("#sheet-body").innerHTML = `
       <div><h2 class="d-name" id="sheet-title">About Stroll</h2>
-        <div class="d-meta">A free personal project for finding coffee, food and drinks within a short walk, in San Francisco, Birmingham, St Albans and Shoreditch.</div></div>
+        <div class="d-meta">A free personal project for finding coffee, food and drinks within a short walk, in San Francisco, Birmingham, St Albans, Shoreditch and Jersey City.</div></div>
       <div class="d-sec"><h3>Check before you go</h3>
-        <p>San Francisco hours, closures and dishes come from a guide prepared on 30 October 2026; Birmingham picks come from Time Out and Visit Birmingham guides, St Albans picks from olive, Harden's and DesignMyNight (all three without opening hours), and Shoreditch picks from Time Out, The Infatuation, olive and London x London, with Time Out's hours where it gave them. All of it can change. Check the venue's own site or Google Maps before you set off. Nothing here is a reservation.</p></div>
+        <p>San Francisco hours, closures and dishes come from a guide prepared on 30 October 2026; Birmingham picks come from Time Out and Visit Birmingham guides, St Albans picks from olive, Harden's and DesignMyNight (all three without opening hours), and Shoreditch picks from Time Out, The Infatuation, olive and London x London, with Time Out's hours where it gave them, and Jersey City picks from The Infatuation, New Jersey Monthly, Time Out, Hoboken Girl and Jersey Digs (without opening hours). All of it can change. Check the venue's own site or Google Maps before you set off. Nothing here is a reservation.</p></div>
       <div class="d-sec"><h3>Not affiliated</h3>
         <p>This app isn't affiliated with or endorsed by any of the places listed. Photos belong to the venues and load from their own websites. To have a photo or listing removed, <a class="link" href="${REPO}/issues" target="_blank" rel="noopener">open an issue on GitHub</a>.</p></div>
       <div class="d-sec"><h3>Your privacy</h3>
